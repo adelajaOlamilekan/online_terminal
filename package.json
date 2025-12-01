@@ -1,0 +1,33 @@
+{
+  "name": "kitchen-sink",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "clean": "turbo run clean",
+    "dev": "turbo run dev",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "check-types": "turbo run check-types"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "prettier": "^3.6.0",
+    "turbo": "^2.6.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "npm@10.9.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "dependencies": {
+    "@xterm/xterm": "^5.5.0",
+    "api": "^0.0.0",
+    "node-pty": "^1.0.0",
+    "web": "^0.1.0",
+    "ws": "^8.18.3"
+  }
+}
